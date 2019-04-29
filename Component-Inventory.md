@@ -1,5 +1,5 @@
-## Core Components
-> The set of components to be published before socialization and marketing of the design system can occur.
+## Published Components
+> The set of components that are currently published and available on the design system.
 
 - [X] Accessibility Guidance
 - [x] Colour Palette
@@ -19,6 +19,9 @@
 - [X] Dropdown
 - [X] Text Input
 - [x] Textarea
+
+## Missing Core Components
+> The components that need to be published before socialization and marketing of the design system can occur.
 - [ ] Variants of text input (email, phone number, date etc)
 - [ ] Micro copy
 - [ ] Labels
