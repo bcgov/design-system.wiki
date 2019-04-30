@@ -1,5 +1,5 @@
 |                  | Usable | Consistent | Versatile | Coded | Considered |
 |------------------|--------|------------|-----------|-------|------------|
-| Primary Button   |-[x]        |            |           |       |            |
+| Primary Button   |- [x]        |            |           |       |            |
 | Secondary Button |        |            |           |       |            |
 | Header           |        |            |           |  -[ ]     |            |
