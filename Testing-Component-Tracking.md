@@ -1,4 +1,4 @@
-#Core Components
+# Core Components
 
 |                  | Usable | Consistent | Versatile | Coded | Considered |
 |------------------|--------|------------|-----------|-------|------------|
@@ -6,4 +6,4 @@
 | Secondary Button |        |            |           |       |            |
 | Header           |        |            |           |  -[ ]     |            |
 
-Future Components
+# Future Components
