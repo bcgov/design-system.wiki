@@ -1,4 +1,5 @@
-Core Components
+#Core Components
+
 |                  | Usable | Consistent | Versatile | Coded | Considered |
 |------------------|--------|------------|-----------|-------|------------|
 | Primary Button   |- [x]        |            |           |       |            |
